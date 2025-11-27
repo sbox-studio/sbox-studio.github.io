@@ -1,0 +1,9 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/typography';
+
+body {
+  /* https://ics.media/entry/240411/ */
+  overflow-wrap: anywhere;
+  word-break: normal;
+  line-break: strict;
+}
